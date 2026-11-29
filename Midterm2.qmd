@@ -804,15 +804,15 @@ Benchmark & 0.290 & 1.196355 & 1.685230 & 0.046351 \\
 
 ### f:
 
-answer
+Increasing the welfare weight assigned to the low type raises the optimal progressivity parameter from $\tau=0.290$ to $\tau=0.414$. The planner now considers the low type's utility more, which makes redistribution more valuable.
 
 ### g:
 
-answer
+Increasing the population share of the low type from one-half to two-thirds raises the optimal progressivity parameter only slightly, from $\tau=0.290$ to $\tau=0.292$. There are now fewer high earners who contribute to the redistribution, so the change will affect the importance of the utility types in terms of welfare, and also the resources available.
 
 ### h:
 
-answer
+The two planners choose different optimal policies. This is because population shares enter the government budget constraint while welfare weights do not. Specifically the equilibrium value of $\lambda(\tau)$ depends on population shares and earnings, so consumption allocations will naturally be changed between f and g.
 
 ### i:
 
@@ -833,7 +833,21 @@ Benchmark & 3 & 0.50 & 0.50 & 0.290 & 1.196355 & 1.685230 & 0.046351 \\
 \end{tabular}
 \end{center}
 
-answer
+• For each split, explain the wage-only and share-only results relative to the benchmark.
+
+For the 95/5 split, increasing the high type wage to 5 raises raises optimal progressivity from $\tau=0.290$ to $\tau=0.414$, because the greater wage inequality means redistribution has more benefits. Reducing the high type's population share to 5% lowers optimal progressivity to $\tau=0.133$. This is because the benefits of progressivity are reduced when there are fewer contributors to redistribution.
+
+For the 99/1 split, the results are more pronounced, and for the same reasons. Increasing the high wage to 20 raises optimal progressivity to $\tau=0.611$, while reducing the high type's population share to 1% lowers it to $\tau=0.039$.
+
+• Use the wage-only and share-only optimal outcomes to explain the combined result.
+
+In the 95/5 case, optimal progressivity is $\tau=0.245$, below the benchmark but above the share-only result of $\tau=0.133$.The higher wage increases the potential benefits of redistribution, but the share effect remains strong so that optimal progressivity still is below the benchmark.
+
+In the 99/1 case, optimal progressivity is at the benchmark, $\tau=0.290$, and the increase in wage offsets the reduction in high-type population share.
+
+• Which change has the larger effect on τ∗?
+
+In the 95/5 case, the population-share shange has the larger effeect, but in the 99/1 case, the wage change has the larger effect. So, neither change dominates consistently.
 
 # Q4 (Daniel)
 
@@ -855,6 +869,7 @@ T'(y_i) = w_iu'(c_i) +v'(n_i) \\ T'(y_i) = w_i \frac{1}{c_i} + \frac{y_i}{w_i} \
 #Baby's first numerical solver :)
 ```{r}
 library(tidyr)
+library(tidyverse)
 
 w_l <- 1
 w_h <- 3
@@ -965,7 +980,7 @@ The low type recieves much more generous transfers when wages change the poputla
 
 # Q5 (together)
 
-### za:
+### a:
 
 \begin{center}
 \scriptsize
@@ -997,3 +1012,35 @@ HSV & 1.685230 & -15.74 \\
 Mirrlees &1.989  &-0.55 \\
 \end{tabular}
 \end{center}
+
+### b:
+
+The high type pays the largest share of its earnings in taxes under Mirrlees (approximately 24.35%), but the marginal tax rate there is approximately zero. These findings are consistent because average and marginal tax rate measurements are separate. We see high redistribution but no marginal distortion to the labor supply.
+
+The low type prefers its Mirrlees allocation, as its consumption is highest and its labor supply is lowest, so it has more utilty. The high type prefers the HSV allocation. It gets more consumption under Mirrlees, but at the cost of a much higher labor supply. Under HSV, its consumption is slightly greater than under linear Ramsey, but labor supply is lower.
+
+GDP per person is lower under all three systems than in the no-tax economy. In linear Ramsey, both types reduce labor supply and there is a 17.80% decline in output. Under HSV, there is a 15.74% decline with both reducing as well. Under Mirrlees, the low type's hours fall but the high type's. ruse. These changes largely offset each other and we see GDP reduced by only 0.55% below the no-tax benchmark. Mirrlees has the highest GDP but this si still under the no-tax ecoonomy. However, it does not have the highest welfare, so we see that greater output does not necessarily imply greater welfare.
+
+### c:
+
+
+
+### d:
+
+HSV can reproduce the optimal linear policy by setting $\tau=0$, so that the after-tax schedule is
+
+$$
+B+\lambda y^{1-\tau}=B+\lambda y.
+$$
+
+To reproduce the optimal linear policy for every income level, we set
+
+$$
+\begin{aligned}
+\tau &= 0,\\
+\lambda &= 1-t^*=0.667,\\
+B &= B^*\approx0.547467.
+\end{aligned}
+$$
+
+Because the HSV planner can also choose nonlinear schedules when $\tau>0$, its feasible policy set includes that of the linear planner. As such, its maximum welfare must be at least as high under the optimal linear tax and transfer.
