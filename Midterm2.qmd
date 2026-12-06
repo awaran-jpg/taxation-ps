@@ -1159,7 +1159,7 @@ The Mirrleesian planner is the best! Take that David and Arun my planner is bett
 
 ### d:
 
-HSV can reproduce the optimal linear policy by setting $\tau=0$, so that the after-tax schedule is
+HSV with a transfer can reproduce the optimal linear policy by setting $\tau=0$, so that the after-tax schedule is
 
 $$
 B+\lambda y^{1-\tau}=B+\lambda y.
