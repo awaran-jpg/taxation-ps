@@ -76,11 +76,11 @@ At the separating optimum, the high-type IC binds, since the planner redistribut
 
 In class we've stated the following conclusion:
 
-> 1.  At an optimum, we can't take all resources from being productive. $V_H > V_L$. The planner can’t equalize utilities. Mimicking takes fewer hours, so that utility is always more than the low-type gets. From binding IC$_H$: $V_H=u(c_L)-v(\tfrac{y_L}{w_H})>V_L$.
+> 1.  At an optimum, we can't take all resources from being productive. $V_H > V_L$. The planner can’t equalize utilities. Mimicking takes fewer hours, so that utility is always more than the low-type gets.
 
-> 2.  At a planner efficient condition, we want the high-type to work as much as possible, so we don't disturb their labor supply. We don’t distort the high-type’s labor supply, $T'(y_H)=0$. The high-type works the efficient amount (MRS=MRT). Taxing $y_H$ at the margin wouldn’t stop mimicking, so it would only cost efficiency. This doesn’t mean the high-type pays no taxes as their average tax is still positive. From the $(c_H,y_H)$ FOCs: $\frac{v'(n_H)}{u'(c_H)}=w_H$.
+> 2.  At an optimum, we want the high-type to work as much as possible, so we don't disturb their labor supply. The high-type works the efficient amount (MRS=MRT). Taxing $y_H$ at the margin wouldn’t stop mimicking, so it would only cost efficiency. This doesn’t mean the high-type pays no taxes as their average tax is still positive. 
 
-> 3.  We can have a marginal tax ($0<T'(y_L)<1$) to preserve incentives, so we can't make the low-type attractive so that the high-type does not end up mimicking the low-type. This relaxes the high-type IC and lets the planner redistribute more. From the IC$_H$ multiplier distorting $y_L$ down.
+> 3.  We can have a marginal tax to preserve incentives, so we can't make the low-type attractive so that the high-type does not end up mimicking the low-type. This relaxes the high-type IC and lets the planner redistribute more.
 
 ## Part B (Ramsey)
 
@@ -98,7 +98,7 @@ $$\begin{aligned}
 \text{linear:}\quad &(1-\tau)\,w_i\,u'\big((1-\tau)w_in_i+B\big)=v'(n_i)
 \end{aligned}$$
 
-An extra hour now adds only $(1-T')w_i$ to consumption instead of $w_i$. The marginal tax rate puts a wedge between the MRS and the MRT ($w_i$), so with $T'>0$ the household works less than at the first best. $B$ does not change the reward to the marginal hour; it acts only through an income effect in $u'(c_i)$. With the linear schedule, both types face the same wedge $\tau$.
+An extra hour now adds only $(1-T')w_i$ to consumption instead of $w_i$. The marginal tax rate puts a wedge between the MRS and the MRT ($w_i$), so with $T'>0$ the household works less than at the first best. $B$ does not change the reward to the marginal hour. It acts only through an income effect.
 
 ### f.
 
@@ -113,7 +113,7 @@ $$\max_{c_i,n_i}\ u(c_i)-v(n_i) \quad \text{s.t.} \quad  c_i=w_in_i-T(w_in_i;\th
 
 ### g.
 
-Dropping the $1/2$ as in Part A:
+Dropping the $1/2$'s as in Part A:
 
 $$\begin{aligned}
 \max_{\theta,\,(c_i,n_i)_{i=L,H}}\ & \big[u(c_L)-v(n_L)\big]+\big[u(c_H)-v(n_H)\big] \\
@@ -124,9 +124,9 @@ $$\begin{aligned}
 & 0\le\tau<1,\quad B\ge 0 &&\text{(linear case)}
 \end{aligned}$$
 
-The constraints are exactly the TDCE conditions from (f), so the planner can only implement allocations that are a TDCE for some $\theta$ in the family. Incentive compatibility is automatic, since each type chooses $n_i$ itself, but the implementable set is smaller than in Mirrlees. With one flat rate, the planner cannot set $T'(y_H)=0$ and $T'(y_L)>0$ at the same time, so Ramsey welfare is at most Mirrlees welfare.
+The constraints are the TDCE conditions from (f), so the planner can only implement allocations that are a TDCE. Incentive compatibility is automatic, since each type chooses $n_i$ itself, but the implementable set is smaller than in Mirrlees. With one flat rate, the planner cannot set $T'(y_H)=0$ and $T'(y_L)>0$ at the same time, so Ramsey welfare is at most Mirrlees welfare.
 
-How would I solve the problem: I'd first fix $\theta$ and solve the TDCE for $n_i(\theta)$, $y_i(\theta)=w_in_i(\theta)$, and $c_i(\theta)=y_i(\theta)-T(y_i(\theta);\theta)$, using the government budget to pin down the transfer. Linear: $B(\tau)=\tau\bar y(\tau)$, so $c_i(\tau)=(1-\tau)w_in_i(\tau)+\tau\bar y(\tau)$. Then, I'd substitute these equilibrium functions into welfare and choose $\theta$:
+How would I solve the problem? I'd first fix $\theta$ and solve the TDCE for $n_i(\theta)$, $y_i(\theta)=w_in_i(\theta)$, and $c_i(\theta)=y_i(\theta)-T(y_i(\theta);\theta)$, using the government budget to pin down the transfer. Linear: $B(\tau)=\tau\bar y(\tau)$, so $c_i(\tau)=(1-\tau)w_in_i(\tau)+\tau\bar y(\tau)$. Then, I'd substitute these equilibrium functions into welfare and choose $\theta$:
 
 $$\max_{\tau}\ W(\tau)=\sum_{i\in\{L,H\}}\Big[u\big(c_i(\tau)\big)-v\big(n_i(\tau)\big)\Big]\quad\rightarrow\quad W'(\tau^*)=0$$
 
@@ -416,7 +416,7 @@ $$
 
 By forcing the planner to respect the household optimality conditions we restrict the planner to tax schedules which can be financed given the behavioral distortions they cause. To solve this problem we first must write each constraint as a function of $\theta$, and then discretize a grid of possible values of $\theta$ and use a a graph of numerical solver to find which value of $\theta$ maximizes welfare. \newpage
 
-# Q2 Linear Taxation
+# Q2 Linear Taxation (David)
 
 ## Part A
 
@@ -501,7 +501,7 @@ The high type is a net taxpayer, so any $t>0$ costs them more in taxes than they
 
 > Which welfare weights would lead the planner to choose each type’s preferred policy?
 
-The planner would pick the low-type if all the weight on the low type, $(\alpha_L,\alpha_H)=(1,0)$. The high type's policy ($t=0$) is a corner. At $t=0$, $n_i=1$ and $c_i=w_i$, so a small tax helps $L$ three times as much as it hurts $H$. The planner stays at $t^*=0$ only if $\alpha_H\ge 3\alpha_L$, i.e. $\alpha_H\ge 3/4$.
+The planner would pick the low-type if all the weight on the low type, $(\alpha_L,\alpha_H)=(1,0)$. The high type's policy ($t=0$) is a corner. At $t=0$, $n_i=1$ and $c_i=w_i$, so a small tax helps $L$ three times as much as it hurts $H$. The planner stays at $t^*=0$ only if $\alpha_H\ge 3\alpha_L$, meaning the planner values the high-type at least 3x as much as the low type.
 
 ```{r}
 #| label: q2-setup
@@ -632,7 +632,7 @@ $t^*$ is roughly unchanged (0.329 vs 0.333), but $B^*$ falls from 0.547 to 0.452
 
 ### h. Same welfare objective, different populations
 
-No. Both planners maximize the same obj. function, but $t^*=0.454$ in f and $0.329$ in part g. The difference comes from the government budget, $B=t\bar y=t\,(p_Ly_L+p_Hy_H)$. In f, half the population are high earners, so each point of $t$ funds a large $B$. In g, only a third are high earners, and the transfer goes to everyone, including the $2/3$ who are low types. So a higher $t$ mostly taxes low types' own earnings back to them. Redistribution costs more, so $t$ is lower; $p_i$ enters the budget, $\alpha_i$ doesn't.
+No. Both planners maximize the same obj. function, but $t^*=0.454$ in f and $0.329$ in part g. The difference comes from the government budget, $B=t\bar y=t\,(p_Ly_L+p_Hy_H)$. In f, half the population are high earners, so each point of $t$ funds a large $B$. In g, only a third are high earners, and the transfer goes to everyone, including the $2/3$ who are low types. So a higher $t$ mostly taxes low types' own earnings back to them. Redistribution costs more, so $t$ is lower.
 
 ### i. A higher wage for a smaller group
 
@@ -655,16 +655,16 @@ knitr::kable(res_i, digits = 3, row.names = FALSE,
 
 > For each split, explain the wage-only and share-only results relative to the benchmark.
 
-- Wage only: $t^*$ rises (0.461 for 95/5, 0.553 for 99/1). The wage gap is wider and half the population is now very productive, more taxes implies bigger $B$. Planner taxes more.
-- Share only: $t^*$ falls (0.110 for 95/5, 0.026 for 99/1). There are few high types to tax, so a higher $t$ mostly taxes the low types and hands it back to them. Planner taxes less.
+- Wage only: $t^*$ rises. The high types earn much more, so each point of tax raises a bigger transfer for the low types, and redistribution pays off more.
+- Share only: $t^*$ falls. With so few high types, a higher tax mostly takes from the low types and hands it back to them, so it isn't worth the work it discourages.
 
 > Use the wage-only and share-only optimal outcomes to explain the combined result.
 
-Both: $t^*=0.228$ (95/5) and $0.264$ (99/1), between the two single changes. The share effect pulls $t^*$ down, since the rich are too few to fund much. The wage effect pulls it back up, since those few earn a lot (at 99/1, $y_H^*\approx 20$, so 1% of people still make up about a fifth of $\bar y$). The combined $t^*$ is still below the benchmark, so the share effect dominates.
+The two effects push in opposite directions, so the combined $t^*$ is somewhere between them. The few high types earn a lot, which pulls $t^*$ up, but there are too few of them to fund much, which pulls it down. The combined $t^*$ is still below the benchmark.
 
 > Which change has the larger effect on $t^*$?
 
-The share change. Relative to the benchmark, it lowers $t^*$ by 0.22 (95/5) and 0.31 (99/1), while the wage change raises it by 0.13 and 0.22. What matters for the planner is how much revenue the high type provides, $p_Hy_H$.
+The share change. It moves $t^*$ further from the benchmark than the wage change does (down 0.31 vs. up 0.22 at 99/1). What matters is how much tax revenue the high types can provide in total, and that depends on how many of them there are, not just how much each one earns.
 
 # Q3 (Arun)
 
@@ -942,9 +942,10 @@ $$
 T'(y_i) = w_iu'(c_i) +v'(n_i) \\
 T'(y_i) = w_i \frac{1}{c_i} + \frac{y_i}{w_i} 
 $$ 
+
 d) #Baby's first numerical solver :)
 
-```{r}
+```{r message=FALSE}
 library(tidyr)
 library(tidyverse)
 
@@ -1058,6 +1059,7 @@ The low type recieves much more generous transfers when wages change the poputla
 
 ### a:
 
+```{=latex}
 \begin{center}
 \scriptsize
 \begin{tabular}{llrrrrrrrrr}
@@ -1088,6 +1090,8 @@ HSV & 1.685230 & -15.74 \\
 Mirrlees &1.989  &-0.55 \\
 \end{tabular}
 \end{center}
+```
+
 
 ### b:
 
@@ -1139,9 +1143,16 @@ best_row <- grid|>
   mutate(ATR_l = T_l/y_l)|>
   mutate(MTR_l = 1- (y_l*c_l)/w_l^2)
 
-print(best_row)
+best_row |>
+  select(y_l, y_h, c_l, c_h, y_bar, W, D_l, D_h) |>
+  knitr::kable(digits = 4)
+
+best_row |>
+  select(T_l, ATR_l, MTR_l, T_h, ATR_h, MTR_h) |>
+  knitr::kable(digits = 4)
 
 ```
+
 The Mirrleesian planner is the best! Take that David and Arun my planner is better than yours! This is because the Mirrleesian planner is not constrained by a tax function. The HSV and Linear bundles are incentive compatible by construction because the households optimize given the tax schedule and so their chosen allocations are a choice over the over bundle in their budget set.
 
 
